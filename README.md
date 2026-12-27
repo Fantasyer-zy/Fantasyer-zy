@@ -15,3 +15,8 @@ I’m a computer science undergraduate at **Tsinghua University**. I’m interes
   <img src="./assets/purr.png" width="368" alt="The cat turns around and purrs with its eyes closed.">
   <p>Prrrr… You can have the keyboard back. Just for five minutes.</p>
 </details>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fantasyer-zy/Fantasyer-zy/snake-output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Fantasyer-zy/Fantasyer-zy/snake-output/snake.svg" width="100%" alt="A red snake eating squares on my GitHub contribution graph.">
+</picture>
